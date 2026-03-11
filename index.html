@@ -1,0 +1,454 @@
+  <!DOCTYPE html>
+  <!DOCTYPE html>
+  <html>
+  
+  <head>
+  
+  <title>SB Tech Services</title>
+  
+  <style>
+  
+  
+  
+  body{
+    
+    <div class="container">
+  
+  <div class="header">
+  SB TECH SERVICES
+  </div>
+  
+  <div class="sub">
+  Servis Buang & Angkut Barang
+  </div>
+  
+  <h3>Estimate Buang Barang</h3>
+  
+  <p>Nama:</p>
+  <input type="text" id="nama" placeholder="Nama anda">
+  
+  <p>Pilih Area:</p>
+  <select id="area">
+  <option>Kinarut</option>
+  <option>Papar</option>
+  <option>Putatan</option>
+  <option>Penampang</option>
+  <option>Kota Kinabalu</option>
+  <option>Inanam</option>
+  </select>
+  
+  <p>Jenis Rumah:</p>
+  <select id="jenisrumah">
+  <option>Landed (Rumah Teres / Semi-D / Banglo)</option>
+  <option>Apartment / Flat</option>
+  <option>Kondominium</option>
+  <option>Office / Shoplot</option>
+  </select>
+  
+  <p>Tarikh Pickup:</p>
+  <input type="date" id="tarikh">
+  
+  <br>
+  
+  <div class="grid">
+  
+  <!-- ITEM -->
+  <label class="item">
+  <input type="checkbox" value="80" onclick="kira()">
+  <img src="https://img.icons8.com/fluency/96/sofa.png">
+  <div>Sofa (RM80)</div>
+  </label>
+  
+  <label class="item">
+  <input type="checkbox" value="60" onclick="kira()">
+  <img src="https://img.icons8.com/fluency/96/fridge.png">
+  <div>Peti Ais (RM60)</div>
+  </label>
+  
+  <label class="item">
+  <input type="checkbox" value="50" onclick="kira()">
+  <img src="https://img.icons8.com/fluency/96/washing-machine.png">
+  <div>Mesin Basuh (RM50)</div>
+  </label>
+  
+  <label class="item">
+  <input type="checkbox" value="70" onclick="kira()">
+  <img src="https://img.icons8.com/fluency/96/wardrobe.png">
+  <div>Almari (RM70)</div>
+  </label>
+  
+  </div>
+  
+  <div class="totalbox">
+  
+  Jumlah Barang: <span id="jumlah">0</span><br>
+  Total: RM <span id="total">0</span>
+  
+  <button onclick="whatsapp()">WhatsApp Booking</button>
+  
+  </div>
+  
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#e8f0ff,#f7f9fc);
+  margin:0;
+  padding:20px;
+  }
+  
+  .grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px;
+  }
+  
+  .item{
+  border:1px solid #ddd;
+  border-radius:12px;
+  padding:20px;
+  text-align:center;
+  background:white;
+  }
+  
+  .item img{
+  width:120px;
+  height:120px;
+  object-fit:contain;
+  display:block;
+  margin:auto;
+  margin-bottom:6px;
+  }
+  
+  .header {
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #2c3e50;
+  }
+  
+  h2 {
+    margin-top: 0;
+  }
+  
+  input, select{
+  width:50%;
+  padding:10px;
+  border-radius:15px;
+  border:1px solid #ccc;
+  margin-bottom:10px;
+  }
+  
+  button {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 100px;
+    border-radius: 30px;
+    font-size: 60px;
+    width: 100%;
+  
+  body{
+  font-family:Arial, sans-serif;
+  background:#0f0f0f;
+  background-image:url("https://www.transparenttextures.com/patterns/concrete-wall.png");
+  margin:0;
+  padding:0;
+  color:white;
+  }
+  
+  .container{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+  }
+  
+  .header{
+  text-align:center;
+  font-size:32px;
+  font-weight:bold;
+  color:#ffc107;
+  margin-bottom:20px;
+  }
+  
+  .sub{
+  text-align:center;
+  color:#ccc;
+  margin-bottom:30px;
+  }
+  
+  input, select{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:none;
+  margin-bottom:12px;
+  font-size:16px;
+  }
+  
+  .grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  }
+  
+  .item{
+  background:#1b1b1b;
+  border-radius:12px;
+  padding:14px;
+  text-align:center;
+  border:1px solid #333;
+  transition:0.2s;
+  }
+  
+  .item:hover{
+  transform:translateY(-3px);
+  box-shadow:0 5px 15px rgba(0,0,0,0.4);
+  border-color:#ffc107;
+  }
+  
+  .item img{
+  width:90px;
+  height:90px;
+  object-fit:contain;
+  margin-bottom:6px;
+  }
+  
+  .totalbox{
+  background:#1b1b1b;
+  padding:15px;
+  border-radius:10px;
+  margin-top:20px;
+  border:1px solid #333;
+  }
+  
+  button{
+  width:100%;
+  background:#ffc107;
+  color:black;
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  font-size:18px;
+  font-weight:bold;
+  margin-top:10px;
+  
+  }
+  </style>
+  
+  </head>
+  
+  <body>
+  
+  <div class="header">
+  SB Tech Services
+  </div>
+  
+  <!-- content estimator sini -->
+  
+  </body>
+  
+  </html>
+    
+    <h2>Estimate Buang Barang</h2>
+    
+    <p>Nama:</p>
+  <input type="text" id="nama" placeholder="Nama anda">
+  
+    
+    <p>Pilih Area:</p>
+  
+  <select id="area">
+    <option value="Kinarut">Kinarut</option>
+    <option value="Papar">Papar</option>
+    <option value="Putatan">Putatan</option>
+    <option value="Penampang">Penampang</option>
+    <option value="Kota Kinabalu">Kota Kinabalu</option>
+    <option value="Inanam">Inanam</option>
+  </select>
+  
+  
+  <p>Jenis Rumah:</p>
+  
+  <select id="rumah">
+    <option value="Landed">Landed (Rumah Teres / Semi-D / Banglo)</option>
+    <option value="Apartment / Condo">Apartment / Condo</option>
+    <option value="Flat">Flat</option>
+    <option value="Rumah Kampung">Rumah Kampung</option>
+  </select>
+  
+  <select id="level" onchange="kira()">
+    <option value="0">landed</option>
+    <option value="20">Level 1 - 3 (+RM20)</option>
+    <option value="40">Level 4 ke atas (+RM40)</option>
+  </select>
+  
+  <p>Tarikh Pickup:</p>
+  <input type="date" id="tarikh">
+  
+  
+  <br><br>
+  
+  
+   <div class="grid">
+    
+    <label class="item">
+      <input type="checkbox" value="80" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/sofa.png" />
+      <div>Sofa (RM80)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="60" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/fridge.png" />
+      <div>Peti Ais (RM60)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="50" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/washing-machine.png" />
+      <div>Mesin Basuh (RM50)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="70" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/wardrobe.png" />
+      <div>Almari (RM70)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="40" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/mattress.png">
+      <div>Tilam (RM40)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="30" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/tv.png" />
+      <div>TV (RM30)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="80" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/bed.png" />
+      <div>Katil (RM80)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="50" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/table.png" />
+      <div>Meja (RM50)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="30" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/chair.png" />
+      <div>Kerusi (RM30)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="120" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/sectional-sofa.png">
+      <div>Sofa L Shape (RM120)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="60" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/kitchen-room.png">
+      <div>Kabinet Dapur (RM60)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="50" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/air-conditioner.png" />
+      <div>Aircond (RM50)</div>
+    </label>
+    
+    <label class="item">
+      <input type="checkbox" value="20" onclick="kira()">
+      <img src="https://img.icons8.com/fluency/96/cardboard-box.png" />
+      <div>Kotak Barang (RM20)</div>
+    </label>
+    
+  </div>
+  
+  
+    <p>Jumlah Barang: <span id="jumlah">0</span></p>
+    
+    Total: RM <span id="total">0</span>
+    <p style="font-size:25px;color:gray;">
+    *Ini hanya anggaran harga. Harga sebenar bergantung lokasi dan jumlah barang.
+  </p>
+    
+    <button onclick="whatsapp()" style="padding:12px 25px;background:green;color:white;border:none;border-radius:6px;font-size:35px;">
+    WhatsApp Booking
+  </button>
+    
+    <script>
+      function kira() {
+    
+    let total = 0;
+    let jumlah = 0;
+    
+    let items = document.querySelectorAll("input[type=checkbox]");
+    
+    items.forEach(function(item) {
+      
+      if (item.checked) {
+        total += parseInt(item.value);
+        jumlah += 1;
+      }
+      
+    });
+    
+    let level = parseInt(document.getElementById("level").value);
+    total += level;
+    
+    document.getElementById("total").innerText = total;
+    document.getElementById("jumlah").innerText = jumlah;
+    
+  }
+      
+      function whatsapp() {
+    
+    let area = document.getElementById("area").value;
+    
+    let rumah = document.getElementById("rumah").value;
+    
+    let level = document.getElementById("level").options[document.getElementById("level").selectedIndex].text;
+    
+    let nama = document.getElementById("nama").value;
+    
+  let tarikh = document.getElementById("tarikh").value;
+  
+    let items = document.querySelectorAll("input[type=checkbox]");
+    
+    let barang = "";
+    
+    items.forEach(function(item) {
+      if (item.checked) {
+        barang += "- " + item.parentElement.querySelector("div").innerText + "\n";
+      }
+    });
+    
+    let total = document.getElementById("total").innerText;
+    
+    let msg = "Hi SB Tech Services\n\nNama: " +
+    nama +
+    "\nArea: " + area +
+    "\nJenis Rumah: " + rumah +
+    "\nTingkat: " + level +
+    "\nTarikh Pickup: " + tarikh +
+    "\n\nBarang:\n" + barang +
+    "\nSila hantar gambar barang untuk anggaran lebih tepat." +
+    "\nEstimate: RM " + total;
+    
+    let url = "https://wa.me/601113050760?text=" + encodeURIComponent(msg);
+    
+    window.location.href = url;
+    
+  }
+  
+    </script>
+    
+  </body>
+  
+  </html>
